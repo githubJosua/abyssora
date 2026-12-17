@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABYSSORA — From end-of-life cargo ships to living archipelagos</title>
+<meta name="description" content="ABYSSORA reads end-of-life cargo ships as inventories of material and space, and reassembles them into an inhabited, reef-building archipelago. First Prize, Fondation Jacques Rougerie 2025, Sea category.">
+<meta property="og:title" content="ABYSSORA — From end-of-life cargo ships to living archipelagos">
+<meta property="og:description" content="An architecture that begins where ship dismantling ends. Nawrass Kamour & Josua Hefti. First Prize, Fondation Jacques Rougerie 2025.">
+<meta property="og:image" content="media/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0d12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hero.webp" imagesrcset="media/hero-sm.webp 1200w, media/hero.webp 2400w" imagesizes="100vw">
+<style>
+:root{--ink:#0a0d12;--deep:#101721;--paper:#efece6;--paper2:#e6e2da;--text:#e9e5de;--muted:#8e97a3;--muted-d:#5b6470;--rust:#c2632f;--line:rgba(233,229,222,.14);--line-d:rgba(10,13,18,.14);
+--serif:"Newsreader",Georgia,serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--pad:clamp(20px,5vw,72px);--max:1360px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font:300 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.label{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.label .n{color:var(--rust);margin-right:.9em}
+h2{font:300 clamp(34px,4.6vw,64px)/1.06 var(--serif);letter-spacing:-.015em}
+h3{font:400 22px/1.25 var(--serif)}
+p+p{margin-top:1em}
+.lead{font:300 clamp(20px,1.8vw,24px)/1.5 var(--serif)}
+.light{background:var(--paper);color:var(--ink)}
+.light .label{color:var(--muted-d)}
+section{padding:clamp(80px,12vw,160px) 0}
+figure figcaption{font:400 11px/1.5 var(--mono);letter-spacing:.06em;color:var(--muted);margin-top:12px;text-transform:uppercase}
+.light figcaption{color:var(--muted-d)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(10,13,18,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:500 13px var(--mono);letter-spacing:.32em;text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{font:400 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--muted);transition:color .2s}
+nav ul a:hover{color:var(--text)}
+@media(max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;padding:0}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:settle 2.4s cubic-bezier(.2,.6,.2,1) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,18,.55) 0%,rgba(10,13,18,0) 30%,rgba(10,13,18,.1) 55%,rgba(10,13,18,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,7vh,80px)}
+.hero h1{font:300 clamp(56px,11vw,168px)/.9 var(--serif);letter-spacing:.04em;margin:18px 0 22px}
+.hero .sub{font:300 italic clamp(20px,2.2vw,30px)/1.3 var(--serif);max-width:20em}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 40px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line)}
+.hero .meta div span{display:block;color:var(--muted);font:400 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.hero .meta div{font:400 13px var(--sans)}
+.award{display:inline-flex;align-items:center;gap:12px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.award:before{content:"";width:28px;height:1px;background:var(--rust)}
+
+/* statement */
+.statement .wrap{display:grid;grid-template-columns:1fr 2fr;gap:40px var(--pad)}
+.statement blockquote{font:300 clamp(30px,3.6vw,52px)/1.15 var(--serif);letter-spacing:-.01em}
+.statement blockquote em{color:var(--rust);font-style:italic}
+.statement .body{grid-column:2;max-width:40em;color:#c7c2ba}
+@media(max-width:860px){.statement .wrap{grid-template-columns:1fr}.statement .body{grid-column:1}}
+
+/* context */
+.context{background:var(--deep)}
+.head{display:grid;grid-template-columns:1fr 2fr;gap:24px var(--pad);margin-bottom:clamp(48px,7vw,96px)}
+.head h2{max-width:14em}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:28px 24px 0 0;border-right:1px solid var(--line);margin-right:24px}
+.stat:last-child{border:0}
+.stat b{display:block;font:300 clamp(48px,5.4vw,80px)/1 var(--serif);color:var(--text)}
+.stat b small{font-size:.45em;color:var(--rust);margin-left:2px}
+.stat p{font-size:14px;color:var(--muted);margin-top:14px;max-width:16em}
+@media(max-width:860px){.stats{grid-template-columns:1fr 1fr}.stat{border:0;margin:0;padding:28px 16px 12px 0}}
+.source{margin-top:28px;font:400 11px var(--mono);color:var(--muted-d);letter-spacing:.04em}
+.source a{color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);margin-top:clamp(56px,8vw,110px)}
+.cols p{color:#c7c2ba}
+.cols .q{font:300 clamp(24px,2.4vw,34px)/1.3 var(--serif);color:var(--text)}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+
+/* method */
+.kit{display:grid;grid-template-columns:1.25fr 1fr;gap:var(--pad);align-items:start}
+@media(max-width:960px){.kit{grid-template-columns:1fr}}
+.table{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:1fr 24px 1.2fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line-d);align-items:baseline}
+.row .from{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.row .arr{color:var(--rust)}
+.row .to{font:400 19px/1.35 var(--serif)}
+.method .note{margin-top:28px;font-size:15px;color:#3d444d;max-width:32em}
+.method .figs{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:clamp(56px,8vw,100px);align-items:end}
+@media(max-width:860px){.method .figs{grid-template-columns:1fr}}
+
+/* bleed */
+.bleed{padding:0;position:relative}
+.bleed img{width:100%;height:min(92vh,62vw);object-fit:cover}
+.bleed figcaption{position:absolute;left:var(--pad);bottom:20px;color:rgba(255,255,255,.7)}
+
+/* archipelago */
+.sys{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:clamp(48px,6vw,80px)}
+.sys div{padding:28px 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+.sys div:last-child{border:0;margin:0}
+.sys h3{margin:14px 0 10px}
+.sys p{font-size:15px;color:var(--muted)}
+@media(max-width:960px){.sys{grid-template-columns:1fr 1fr}.sys div{border:0;margin:0;padding:28px 20px 8px 0}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.pair{grid-template-columns:1fr}}
+
+/* modules */
+.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,36px)}
+.mods figure{background:#fff;border:1px solid var(--line-d)}
+.mods figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.mods figcaption{padding:16px 18px 18px;margin:0;border-top:1px solid var(--line-d)}
+.mods figcaption b{display:block;font:400 19px var(--serif);text-transform:none;letter-spacing:0;color:var(--ink);margin-bottom:4px}
+@media(max-width:860px){.mods{grid-template-columns:1fr}}
+.drawings{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,36px);margin-top:clamp(16px,2.4vw,36px)}
+.drawings figure{background:#fff;border:1px solid var(--line-d);padding:clamp(16px,3vw,40px)}
+@media(max-width:760px){.drawings{grid-template-columns:1fr}}
+.prog{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.prog span{font:400 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line-d);padding:7px 12px;border-radius:99px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.gal button{all:unset;cursor:zoom-in;overflow:hidden;position:relative;display:block}
+.gal button img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.6,.2,1)}
+.gal button:hover img{transform:scale(1.03)}
+.gal button:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.gal .g1{grid-column:span 8;aspect-ratio:3/2}.gal .g2{grid-column:span 4;aspect-ratio:3/4}.gal .g3,.gal .g4{grid-column:span 6;aspect-ratio:3/2}.gal .g5{grid-column:span 7;aspect-ratio:3/2}.gal .g6{grid-column:span 5;aspect-ratio:15/14}
+@media(max-width:760px){.gal .g1,.gal .g2,.gal .g3,.gal .g4,.gal .g5,.gal .g6{grid-column:span 12;aspect-ratio:3/2}}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,8,11,.96);display:none;align-items:center;justify-content:center;padding:4vw}
+.lb.open{display:flex}
+.lb img{max-height:88vh;width:auto;max-width:100%}
+.lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:var(--text);font:400 12px var(--mono);letter-spacing:.16em;cursor:pointer;padding:10px}
+
+/* film */
+.film video{width:100%;aspect-ratio:16/9;background:#000}
+.film .wrap>div{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+
+/* position */
+.pos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);border-top:1px solid var(--line-d);padding-top:36px}
+.pos h3{margin-bottom:12px}
+.pos p{font-size:15.5px;color:#3d444d}
+@media(max-width:860px){.pos{grid-template-columns:1fr}}
+
+/* collaboration */
+.collab{background:var(--deep)}
+.collab .grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad)}
+@media(max-width:860px){.collab .grid{grid-template-columns:1fr}}
+.collab ol{list-style:none;counter-reset:c;border-top:1px solid var(--line)}
+.collab li{counter-increment:c;padding:20px 0 20px 52px;border-bottom:1px solid var(--line);position:relative;color:#c7c2ba;font-size:16px}
+.collab li:before{content:"0" counter(c);position:absolute;left:0;top:22px;font:500 12px var(--mono);color:var(--rust)}
+.collab li b{display:block;font:400 19px var(--serif);color:var(--text);margin-bottom:4px}
+
+/* team */
+.team{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);margin-top:clamp(40px,6vw,72px)}
+.team div{border-top:1px solid var(--line);padding-top:24px}
+.team h3{font-size:30px;margin-bottom:6px}
+.team .role{margin-bottom:16px}
+.team p{color:var(--muted);font-size:15.5px;max-width:30em}
+@media(max-width:760px){.team{grid-template-columns:1fr}}
+.contact{margin-top:clamp(72px,10vw,140px);display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:40px}
+.contact a.mail{font:300 clamp(28px,4vw,56px)/1.1 var(--serif);text-decoration:none;border-bottom:1px solid var(--rust)}
+.contact a.mail:hover{color:var(--rust)}
+footer{padding:28px 0 36px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.6,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero img{animation:none;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top">ABYSSORA</a>
+  <ul>
+    <li><a href="#context">Context</a></li>
+    <li><a href="#method">Method</a></li>
+    <li><a href="#archipelago">Archipelago</a></li>
+    <li><a href="#modules">Modules</a></li>
+    <li><a href="#film">Film</a></li>
+    <li><a href="#team">Team</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <img src="media/hero.webp" srcset="media/hero-sm.webp 1200w, media/hero.webp 2400w" sizes="100vw" alt="Night view across the Abyssora archipelago: steel fragments rising from the sea beside a cargo ship" fetchpriority="high">
+  <div class="wrap">
+    <div class="award">First Prize · Fondation Jacques Rougerie 2025 · Sea</div>
+    <h1>ABYSSORA</h1>
+    <p class="sub">From end-of-life cargo ships to living archipelagos.</p>
+    <div class="meta">
+      <div><span>Authors</span>Nawrass Kamour, Josua Hefti</div>
+      <div><span>Site</span>Khatmat Malakha, North Batinah, Oman</div>
+      <div><span>Type</span>Marine architecture · Circular reuse · Artificial reef</div>
+      <div><span>Status</span>Ongoing research, open to collaboration</div>
+    </div>
+  </div>
+</header>
+
+<section class="statement">
+  <div class="wrap">
+    <div class="label rv"><span class="n">00</span>Project</div>
+    <blockquote class="rv">They carried the world’s goods. <em>Now they carry its life.</em></blockquote>
+    <div class="body rv">
+      <p class="lead">After roughly twenty-five years at sea, a cargo ship is sold, stripped of its identity and sent to a breaking yard. Its steel does not disappear. It is cut, sold and melted, and the knowledge built into it is lost along the way.</p>
+      <p>ABYSSORA begins at that moment. It reads each decommissioned vessel as an inventory of material, structure and space, dismantles it selectively, and reassembles the parts into an archipelago at sea: inhabited above the waterline, colonised by marine life below it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="context" id="context">
+  <div class="wrap">
+    <div class="head">
+      <div class="label rv"><span class="n">01</span>Context</div>
+      <h2 class="rv">Shipbreaking is where global trade ends, and where architectural thinking usually stops.</h2>
+    </div>
+    <div class="stats rv">
+      <div class="stat"><b>321</b><p>ocean-going vessels sold for dismantling worldwide in 2025</p></div>
+      <div class="stat"><b>85<small>%</small></b><p>of the scrapped tonnage broken down on three beaches in Bangladesh, India and Pakistan</p></div>
+      <div class="stat"><b>11</b><p>workers killed, and at least 62 more injured, on those yards in 2025</p></div>
+      <div class="stat"><b>14</b><p>ships dismantled in the EU in the same year</p></div>
+    </div>
+    <p class="source">Source: <a href="https://shipbreakingplatform.org/platform-publishes-list-2025/" target="_blank" rel="noopener">NGO Shipbreaking Platform, 2025 shipbreaking records</a> (published February 2026).</p>
+    <div class="cols">
+      <div class="rv">
+        <p>Most end-of-life ships are still driven onto tidal mud and cut apart by hand, exposing workers to asbestos, heavy metals and residual fuel, and coastlines to what the industry leaves behind. As the global fleet ages, the volume of ships reaching the end of their service life is expected to rise.</p>
+        <p>The industry is changing. Oman is building a dry-dock recycling facility at Khatmat Malakha that turns ships into low-carbon steel, and safe, controlled dismantling is spreading. ABYSSORA is sited next to this new kind of yard and works with it, not against it.</p>
+      </div>
+      <p class="q rv">But even the cleanest yard ends with a ship reduced to scrap. ABYSSORA asks a further question: not only how to dismantle a ship responsibly, but what could be built from what remains.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light method" id="method">
+  <div class="wrap">
+    <div class="head">
+      <div class="label rv"><span class="n">02</span>Method</div>
+      <h2 class="rv">Reading a ship as a kit of parts, before it is cut.</h2>
+    </div>
+    <div class="kit">
+      <figure class="rv"><img loading="lazy" src="media/inventory-structured.webp" width="2000" height="1333" alt="Structured inventory of ship fragments, catalogued by type"><figcaption>Inventory — every fragment catalogued and re-certified</figcaption></figure>
+      <div class="rv">
+        <div class="table">
+          <div class="row"><span class="from">Hull sections</span><span class="arr">→</span><span class="to">Protective shells for dwelling and gathering</span></div>
+          <div class="row"><span class="from">Frames &amp; racks</span><span class="arr">→</span><span class="to">Load-bearing scaffolds seeded with coral and algae</span></div>
+          <div class="row"><span class="from">Cargo holds</span><span class="arr">→</span><span class="to">Halls for research and assembly</span></div>
+          <div class="row"><span class="from">Tanks</span><span class="arr">→</span><span class="to">Water-treatment and aquaculture modules</span></div>
+          <div class="row"><span class="from">Deck plating</span><span class="arr">→</span><span class="to">Platforms and walkways</span></div>
+          <div class="row"><span class="from">Rails</span><span class="arr">→</span><span class="to">Underwater circulation for power, water, data and people</span></div>
+        </div>
+        <p class="note">A ship is already an architecture: hull, skeleton, holds and tanks, each with its own span and logic. Selective dismantling keeps these parts intact. Each vessel therefore yields a family of modules, its own fragment of the archipelago, shaped by what kind of ship it was.</p>
+      </div>
+    </div>
+    <div class="figs">
+      <figure class="rv"><img loading="lazy" src="media/plan.webp" width="2000" height="1333" alt="Plan view of the archipelago radiating from a central hull" style="background:#0a0d12"><figcaption>Plan — the central hull and the fragments that grow from it</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="media/inventory-overlay.webp" width="1333" height="2000" alt="Ship inventory overlaid on the dismantled hull"><figcaption>Inventory overlay on the original vessel</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<figure class="bleed">
+  <img loading="lazy" src="media/from-boat.webp" srcset="media/from-boat-sm.webp 1000w, media/from-boat.webp 2000w" sizes="100vw" alt="The archipelago seen from an approaching boat at dusk">
+  <figcaption>Approach by sea</figcaption>
+</figure>
+
+<section id="archipelago">
+  <div class="wrap">
+    <div class="head">
+      <div class="label rv"><span class="n">03</span>Archipelago</div>
+      <h2 class="rv">A system rather than an object: fragments that grow, detach and reconnect.</h2>
+    </div>
+    <div class="pair">
+      <figure class="rv"><img loading="lazy" src="media/archipelago.webp" srcset="media/archipelago-sm.webp 1000w, media/archipelago.webp 2000w" sizes="(max-width:760px) 100vw, 50vw" width="2000" height="1333" alt="Aerial axonometric of the archipelago at night"><figcaption>Composition — above water</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="media/below.webp" srcset="media/below-sm.webp 1000w, media/below.webp 2000w" sizes="(max-width:760px) 100vw, 50vw" width="2000" height="1333" alt="View from below the surface showing the underwater circulation network"><figcaption>Composition — below water</figcaption></figure>
+    </div>
+    <div class="sys rv">
+      <div><span class="label">Hub</span><h3>The central hull</h3><p>One ship remains largely whole as the base for repair, energy and logistics.</p></div>
+      <div><span class="label">Circulation</span><h3>The octopus spine</h3><p>Rails become underwater tubes radiating from the hub, carrying power, water, data and people between fragments.</p></div>
+      <div><span class="label">Envelope</span><h3>Fish-scale cladding</h3><p>Hull fragments overlap like scales to shield, shade and, with integrated solar panels, power each module.</p></div>
+      <div><span class="label">Ecology</span><h3>Breathing patches</h3><p>Floating membranes act as plazas, farms and filters; bio-sand and algae loops clean the water beneath them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="modules">
+  <div class="wrap">
+    <div class="head">
+      <div class="label rv"><span class="n">04</span>Modules</div>
+      <div class="rv">
+        <h2>Above water they protect human life. Below water, marine life.</h2>
+        <div class="prog"><span>Dwelling</span><span>Work</span><span>Research</span><span>Public gathering</span><span>Aquaculture</span><span>Reef regeneration</span></div>
+      </div>
+    </div>
+    <div class="mods">
+      <figure class="rv"><img loading="lazy" src="media/module-1-axo.webp" width="1600" height="2000" alt="Module 1 axonometric"><figcaption><b>Module 1</b>Axonometric</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="media/module-2-axo.webp" width="1600" height="2000" alt="Module 2 axonometric"><figcaption><b>Module 2</b>Axonometric</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="media/module-3-axo.webp" width="1599" height="2000" alt="Module 3 axonometric"><figcaption><b>Module 3</b>Axonometric</figcaption></figure>
+    </div>
+    <div class="drawings">
+      <figure class="rv"><img loading="lazy" src="media/module-1-section.webp" width="1333" height="2000" alt="Section through Module 1 from above the waterline to the seabed"><figcaption>Section — continuity of life above and beneath the water</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="media/floorplans.webp" width="1418" height="2000" alt="Floor plans of modules 1 to 3"><figcaption>Floor plans — modules 1 to 3</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="views">
+  <div class="wrap">
+    <div class="head">
+      <div class="label rv"><span class="n">05</span>Views</div>
+      <h2 class="rv">Raw steel, visible cuts and welds, and the sea on every side.</h2>
+    </div>
+    <div class="gal rv">
+      <button class="g1" data-full="media/module-3.webp" aria-label="Enlarge: Module 3 at dusk"><img loading="lazy" src="media/module-3-sm.webp" alt="Module 3 at dusk with a cargo ship behind"></button>
+      <button class="g2" data-full="media/interior.webp" aria-label="Enlarge: interior"><img loading="lazy" src="media/interior-sm.webp" alt="Interior of a module with layered hull shells"></button>
+      <button class="g3" data-full="media/module-2.webp" aria-label="Enlarge: Module 2"><img loading="lazy" src="media/module-2-sm.webp" alt="Module 2 rising from the water"></button>
+      <button class="g4" data-full="media/from-module.webp" aria-label="Enlarge: view from a module"><img loading="lazy" src="media/from-module-sm.webp" alt="View from inside a module across the archipelago"></button>
+      <button class="g5" data-full="media/hero.webp" aria-label="Enlarge: night view"><img loading="lazy" src="media/hero-sm.webp" alt="Night view of the archipelago"></button>
+      <button class="g6" data-full="media/island.webp" aria-label="Enlarge: small island"><img loading="lazy" src="media/island-sm.webp" alt="Top view of a small island fragment"></button>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film" style="padding-top:0">
+  <div class="wrap">
+    <div><div><div class="label"><span class="n">06</span>Film</div><h2 style="margin-top:14px">From yard to archipelago</h2></div><span class="label">60 s</span></div>
+    <video controls preload="none" playsinline poster="media/film-poster.webp"><source src="media/abyssora-film.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <div class="head">
+      <div class="label rv"><span class="n">07</span>Position</div>
+      <h2 class="rv">Transformation, not preservation.</h2>
+    </div>
+    <div class="pos rv">
+      <div><h3>Working with industry</h3><p>ABYSSORA does not try to save ships or romanticise their destruction. It accepts that dismantling will happen and starts after it, using the material that global trade leaves behind.</p></div>
+      <div><h3>Honest material</h3><p>The reused steel keeps its scars, cuts and welds. There is no cosmetic finish: the structure shows where it came from, and makes the end of the ship’s life visible instead of hiding it.</p></div>
+      <div><h3>Replicable</h3><p>Every ship yields a different set of parts, but the method stays the same. It can be applied wherever ships are recycled, as a prototype for post-industrial coastal architecture.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="collab" id="collab">
+  <div class="wrap grid">
+    <div>
+      <div class="label rv"><span class="n">08</span>Next steps</div>
+      <h2 class="rv" style="margin-top:18px">ABYSSORA starts where controlled dismantling ends.</h2>
+      <p class="lead rv" style="margin-top:28px;color:#c7c2ba">We are looking to develop the project with partners in ship recycling, port infrastructure and marine ecology.</p>
+    </div>
+    <ol class="rv">
+      <li><b>Component recovery</b>Which parts of a vessel can be cut, tested and certified for structural reuse, and at what cost compared to scrap.</li>
+      <li><b>A first fragment</b>A pilot built from one ship’s inventory, tested at sea.</li>
+      <li><b>Reef performance</b>Monitoring how submerged steel is colonised over time, with marine biologists.</li>
+      <li><b>Phasing &amp; governance</b>How the archipelago grows ship by ship, who operates it and how it connects to existing port infrastructure.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0">
+      <div class="label rv"><span class="n">09</span>Team</div>
+      <h2 class="rv">Nawrass Kamour &amp; Josua Hefti</h2>
+    </div>
+    <div class="team">
+      <div class="rv"><h3>Nawrass Kamour</h3><p class="label role">Architect · Confluence Institute / ENSA Versailles</p><p>Completing a master’s in architecture between the Confluence Institute and ENSA Versailles, with Libyan and Moroccan roots. A surfer who reads the sea as closely as the city, drawn to what seems broken or impossible as the starting point for something new.</p></div>
+      <div class="rv"><h3>Josua Hefti</h3><p class="label role">Architect · ETH Zürich · MVRDV · Confluence</p><p>Trained at ETH Zürich, HSLU Luzern and the Confluence Institute in Paris, with practice at MVRDV in Rotterdam. Works between imagination and reality, where innovation, social responsibility and sustainability meet, through code, text, images, models and film.</p></div>
+    </div>
+    <div class="contact rv">
+      <div><p class="label" style="margin-bottom:14px">Contact</p><a class="mail" href="mailto:hefti.josua@gmail.com?subject=ABYSSORA">hefti.josua@gmail.com</a></div>
+      <div class="label" style="text-align:right;line-height:2">First Prize · Fondation Jacques Rougerie 2025<br>Architecture &amp; Innovation for the Sea</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap label"><span>© 2025–2026 Nawrass Kamour &amp; Josua Hefti. All images by the authors.</span><a href="https://josuahefti.com" target="_blank" rel="noopener">josuahefti.com</a></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button id="lbx">CLOSE ✕</button><img alt=""></div>
+
+<script>
+(()=>{const n=document.getElementById('nav'),s=()=>n.classList.toggle('solid',scrollY>40);s();addEventListener('scroll',s,{passive:true});
+const io='IntersectionObserver'in window?new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),x=document.getElementById('lbx');let last;
+const close=()=>{lb.classList.remove('open');li.src='';last&&last.focus()};
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{last=b;li.src=b.dataset.full;li.alt=b.querySelector('img').alt;lb.classList.add('open');x.focus()}));
+x.addEventListener('click',close);lb.addEventListener('click',e=>{if(e.target===lb)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))close()});})();
+</script>
+</body>
+</html>
